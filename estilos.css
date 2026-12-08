@@ -1,0 +1,131 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f1f5fb;
+    padding: 20px;
+}
+
+.panel {
+    max-width: 1000px;
+    margin: auto;
+}
+
+.tarjetaLogin {
+    max-width: 400px;
+    margin: 80px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, .1);
+}
+
+h1, h2 {
+    color: #1565c0;
+    margin-bottom: 15px;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background: #1565c0;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0f4d99;
+}
+
+nav {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+nav a {
+    padding: 10px;
+    border-radius: 5px;
+    background: #1565c0;
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    background: #0f4d99;
+}
+
+nav a.activo {
+    background: #0f4d99;
+    outline: 2px solid #90caf9;
+}
+
+.seccion {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, .1);
+}
+
+.tarjetas {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.tarjeta {
+    flex: 1;
+    min-width: 180px;
+    background: #eaf3ff;
+    text-align: center;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    background: #eef4ff;
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.acciones {
+    display: flex;
+    gap: 8px;
+}
+
+.eliminar {
+    background: red;
+}
+
+.eliminar:hover {
+    background: darkred;
+}
+
+.grafica {
+    max-width: 500px;
+    margin: 25px auto 0;
+}
+
+.mensaje {
+    margin-top: 8px;
+    color: #c62828;
+}

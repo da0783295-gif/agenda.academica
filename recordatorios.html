@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agenda Académica - Recordatorios</title>
+<link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+
+<div class="panel">
+
+    <h1>Agenda Académica</h1>
+
+    <button id="btnSalir">Cerrar Sesión</button>
+
+    <br><br>
+
+    <nav>
+        <a href="inicio.html">Inicio</a>
+        <a href="materias.html">Materias</a>
+        <a href="actividades.html">Actividades</a>
+        <a href="recordatorios.html" class="activo">Recordatorios</a>
+    </nav>
+
+    <div class="seccion">
+
+        <h2>Recordatorios</h2>
+
+        <input type="text" id="nombreRecordatorio" placeholder="Escribe un recordatorio">
+
+        <button id="btnAgregar">Agregar Recordatorio</button>
+
+        <div id="listaRecordatorios"></div>
+
+    </div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="../js/datos.js"></script>
+<script src="../js/recordatorios.js"></script>
+</body>
+</html>

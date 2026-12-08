@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agenda Académica - Iniciar sesión</title>
+<link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+
+<div class="tarjetaLogin">
+
+    <h1>Agenda Académica</h1>
+
+    <p>Inicia sesión para continuar</p>
+
+    <input type="email" id="correo" placeholder="Correo institucional">
+
+    <input type="password" id="contrasena" placeholder="Contraseña (mínimo 6 caracteres)">
+
+    <p><small>Solo para crear cuenta:</small></p>
+
+    <input type="text" id="matricula" placeholder="Matrícula">
+
+    <select id="carrera">
+        <option value="">Selecciona tu carrera</option>
+    </select>
+
+    <button id="btnIngresar">Ingresar</button>
+    <button id="btnCrear">Crear cuenta</button>
+
+    <p id="mensajeLogin" class="mensaje"></p>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="../js/datos.js"></script>
+<script src="../js/login.js"></script>
+</body>
+</html>

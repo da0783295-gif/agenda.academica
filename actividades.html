@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agenda Académica - Actividades</title>
+<link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+
+<div class="panel">
+
+    <h1>Agenda Académica</h1>
+
+    <button id="btnSalir">Cerrar Sesión</button>
+
+    <br><br>
+
+    <nav>
+        <a href="inicio.html">Inicio</a>
+        <a href="materias.html">Materias</a>
+        <a href="actividades.html" class="activo">Actividades</a>
+        <a href="recordatorios.html">Recordatorios</a>
+    </nav>
+
+    <div class="seccion">
+
+        <h2>Actividades</h2>
+
+        <input type="text" id="nombreActividad" placeholder="Actividad">
+
+        <input type="date" id="fechaActividad">
+
+        <select id="materiaActividad">
+            <option value="">Selecciona materia</option>
+        </select>
+
+        <button id="btnAgregar">Agregar Actividad</button>
+
+        <p id="mensaje" class="mensaje"></p>
+
+        <div id="listaActividades"></div>
+
+    </div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="../js/datos.js"></script>
+<script src="../js/actividades.js"></script>
+</body>
+</html>

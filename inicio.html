@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agenda Académica - Inicio</title>
+<link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+
+<div class="panel">
+
+    <h1>Agenda Académica</h1>
+
+    <button id="btnSalir">Cerrar Sesión</button>
+
+    <br><br>
+
+    <nav>
+        <a href="inicio.html" class="activo">Inicio</a>
+        <a href="materias.html">Materias</a>
+        <a href="actividades.html">Actividades</a>
+        <a href="recordatorios.html">Recordatorios</a>
+    </nav>
+
+    <div class="seccion">
+
+        <h2>Panel Principal</h2>
+
+        <div class="tarjetas">
+
+            <div class="tarjeta">
+                <h2 id="totalMaterias">0</h2>
+                <p>Materias</p>
+            </div>
+
+            <div class="tarjeta">
+                <h2 id="totalActividades">0</h2>
+                <p>Actividades</p>
+            </div>
+
+            <div class="tarjeta">
+                <h2 id="totalRecordatorios">0</h2>
+                <p>Recordatorios</p>
+            </div>
+
+        </div>
+
+        <div class="grafica">
+            <canvas id="grafica"></canvas>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="../js/datos.js"></script>
+<script src="../js/inicio.js"></script>
+</body>
+</html>
